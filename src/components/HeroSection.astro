@@ -1,0 +1,524 @@
+
+<section class="hero">
+  <div class="hero-grid"></div>
+
+  <div class="container hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <span class="status-dot"></span>
+        INDEPENDENT THINKING · PRACTICAL CREATION
+      </p>
+
+      <p class="intro">Hello, I'm</p>
+
+      <h1>
+        Vara Prasad<br />
+        <span>Jada.</span>
+      </h1>
+
+      <h2>
+        I question how things work.<br />
+        I look for a better way.
+      </h2>
+
+      <p class="hero-description">
+        I explore practical problems, challenge the usual approach,
+        and turn ideas into working digital solutions through
+        experimentation and technology.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary-action" href="#work">
+          Explore my work <span aria-hidden="true">↗</span>
+        </a>
+        <a class="secondary-action" href="https://github.com/Varaprasad-Jada"
+          target="_blank" rel="noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span>INDEPENDENT CREATOR</span>
+        <span class="meta-divider"></span>
+        <span>BUILDING THROUGH CURIOSITY</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="Portrait of Vara Prasad Jada">
+      <div class="visual-topline">
+        <span>IDEAS / EXPERIMENTS / SOLUTIONS</span>
+        <span>VJ — 01</span>
+      </div>
+
+      <div class="portrait-stage">
+        <div class="portrait-glow"></div>
+
+        <div class="portrait-frame">
+          <img
+            src="/assets/images/vara-prasad.webp"
+            alt="Vara Prasad Jada"
+            class="portrait-image"
+            fetchpriority="high"
+            loading="eager"
+          />
+
+          <div class="portrait-overlay"></div>
+          <div class="portrait-corner corner-tl"></div>
+          <div class="portrait-corner corner-tr"></div>
+          <div class="portrait-corner corner-bl"></div>
+          <div class="portrait-corner corner-br"></div>
+        </div>
+
+        <span class="portrait-index portrait-index-top">
+          01 / IDENTITY
+        </span>
+
+        <span class="portrait-indicator indicator-green"></span>
+        <span class="portrait-indicator indicator-gold"></span>
+      </div>
+
+      <div class="portrait-caption">
+        INDEPENDENT THINKER <span>·</span> CREATOR
+      </div>
+
+      <div class="visual-bottomline">
+        <span>THINK INDEPENDENTLY.</span>
+        <span>BUILD PURPOSEFULLY.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-bottom container">
+    <span>SCROLL TO EXPLORE</span>
+    <span class="scroll-line"></span>
+    <span>01 — INTRODUCTION</span>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 720px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 90px 0 45px;
+    background:
+      radial-gradient(ellipse at 77% 48%, rgba(47,184,26,.09), transparent 34%),
+      linear-gradient(120deg, #080c09 45%, #0c120d 100%);
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: .17;
+    background-image:
+      linear-gradient(rgba(166,185,170,.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(166,185,170,.08) 1px, transparent 1px);
+    background-size: 54px 54px;
+    mask-image: linear-gradient(to right, transparent, black 35%, black 85%, transparent);
+  }
+
+  .hero-layout {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .hero-copy {
+    position: relative;
+    z-index: 2;
+    padding: 35px 0;
+  }
+
+  .eyebrow,
+  .hero-meta,
+  .visual-topline,
+  .visual-bottomline,
+  .portrait-index,
+  .hero-bottom {
+    font-family: var(--font-display);
+    font-size: .69rem;
+    font-weight: 600;
+    letter-spacing: .14em;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--muted);
+    margin-bottom: 42px;
+  }
+
+  .status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 12px rgba(109,255,63,.7);
+  }
+
+  .intro {
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  h1 {
+    font-size: clamp(3.6rem, 6.4vw, 6.3rem);
+    letter-spacing: -.055em;
+    line-height: .98;
+    font-weight: 600;
+    margin-bottom: 34px;
+  }
+
+  h1 span {
+    color: var(--green);
+  }
+
+  h2 {
+    font-family: var(--font-body);
+    font-size: clamp(1.35rem, 2.1vw, 1.85rem);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -.025em;
+    margin-bottom: 18px;
+  }
+
+  .hero-description {
+    max-width: 490px;
+    font-size: 1.04rem;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 26px;
+    margin-top: 35px;
+  }
+
+  .primary-action,
+  .secondary-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    font-family: var(--font-display);
+    font-size: .83rem;
+    font-weight: 600;
+    transition: .25s ease;
+  }
+
+  .primary-action {
+    padding: 14px 20px;
+    color: #080c09;
+    background: var(--green);
+    border: 1px solid var(--green);
+  }
+
+  .primary-action:hover {
+    background: transparent;
+    color: var(--green);
+  }
+
+  .secondary-action {
+    color: var(--text);
+  }
+
+  .secondary-action:hover {
+    color: var(--gold);
+  }
+
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 65px;
+    color: #849487;
+    font-size: .61rem;
+  }
+
+  .meta-divider {
+    width: 25px;
+    height: 1px;
+    background: var(--red);
+  }
+
+  /* Portrait panel */
+
+  .hero-visual {
+    position: relative;
+    min-height: 590px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 18px 10px;
+    border-top: 1px solid rgba(201,164,76,.45);
+    border-bottom: 1px solid rgba(165,31,43,.55);
+    background:
+      radial-gradient(ellipse at 50% 50%, rgba(47,184,26,.08), transparent 65%),
+      linear-gradient(145deg, rgba(16,24,17,.55), rgba(8,12,9,.1));
+  }
+
+  .visual-topline,
+  .visual-bottomline {
+    display: flex;
+    justify-content: space-between;
+    color: #849487;
+    font-size: .59rem;
+  }
+
+  .visual-topline span:last-child {
+    color: var(--gold);
+  }
+
+  .visual-bottomline span:last-child {
+    color: var(--red);
+  }
+
+  .portrait-stage {
+    position: relative;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 450px;
+    padding: 22px 25px;
+  }
+
+  .portrait-glow {
+    position: absolute;
+    width: 75%;
+    height: 75%;
+    border-radius: 50%;
+    background: rgba(47,184,26,.13);
+    filter: blur(65px);
+    pointer-events: none;
+  }
+
+  .portrait-frame {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 365px);
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #080c09;
+    border: 1px solid rgba(201,164,76,.55);
+    box-shadow:
+      0 0 0 7px rgba(201,164,76,.035),
+      0 20px 65px rgba(0,0,0,.45),
+      0 0 35px rgba(47,184,26,.10);
+    clip-path: polygon(
+      0 3%, 5% 0, 95% 0, 100% 3%,
+      100% 97%, 95% 100%, 5% 100%, 0 97%
+    );
+  }
+
+  .portrait-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .portrait-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(to bottom, transparent 60%, rgba(8,12,9,.18)),
+      linear-gradient(135deg, rgba(109,255,63,.04), transparent 40%);
+  }
+
+  .portrait-corner {
+    position: absolute;
+    z-index: 2;
+    width: 25px;
+    height: 25px;
+    pointer-events: none;
+  }
+
+  .corner-tl {
+    top: 10px;
+    left: 10px;
+    border-top: 2px solid var(--green);
+    border-left: 2px solid var(--green);
+  }
+
+  .corner-tr {
+    top: 10px;
+    right: 10px;
+    border-top: 2px solid var(--gold);
+    border-right: 2px solid var(--gold);
+  }
+
+  .corner-bl {
+    bottom: 10px;
+    left: 10px;
+    border-bottom: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
+  }
+
+  .corner-br {
+    bottom: 10px;
+    right: 10px;
+    border-bottom: 2px solid var(--green);
+    border-right: 2px solid var(--green);
+  }
+
+  .portrait-index {
+    position: absolute;
+    z-index: 3;
+    color: var(--muted);
+    font-size: .55rem;
+    pointer-events: none;
+  }
+
+  .portrait-index-top {
+    top: 13%;
+    left: 0;
+  }
+
+  .portrait-indicator {
+    position: absolute;
+    z-index: 3;
+    width: 9px;
+    height: 9px;
+    transform: rotate(45deg);
+  }
+
+  .indicator-green {
+    top: 17%;
+    right: 9%;
+    background: var(--green);
+    box-shadow: 0 0 13px var(--green);
+  }
+
+  .indicator-gold {
+    bottom: 18%;
+    left: 8%;
+    background: var(--gold);
+    box-shadow: 0 0 13px rgba(201,164,76,.65);
+  }
+
+  /* Caption sits below the portrait, never over the image */
+
+  .portrait-caption {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin: -5px 0 16px;
+    color: var(--gold);
+    font-family: var(--font-display);
+    font-size: .58rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-align: center;
+  }
+
+  .portrait-caption span {
+    color: var(--green);
+    padding-inline: 5px;
+  }
+
+  .hero-bottom {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 45px;
+    color: #718174;
+    font-size: .57rem;
+  }
+
+  .scroll-line {
+    width: 50px;
+    height: 1px;
+    background: var(--green-deep);
+  }
+
+  .hero-bottom span:last-child {
+    margin-left: auto;
+  }
+
+  @media (max-width: 900px) {
+    .hero-layout {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+
+    .hero-copy {
+      padding-bottom: 0;
+    }
+
+    .hero-visual {
+      min-height: 590px;
+    }
+
+    .portrait-frame {
+      max-width: 340px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .hero {
+      padding-top: 65px;
+      min-height: auto;
+    }
+
+    .eyebrow {
+      font-size: .58rem;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: clamp(3.3rem, 14vw, 5rem);
+    }
+
+    .hero-meta {
+      flex-wrap: wrap;
+      margin-top: 42px;
+      font-size: .53rem;
+    }
+
+    .hero-visual {
+      min-height: 510px;
+      padding-inline: 7px;
+    }
+
+    .portrait-stage {
+      min-height: 390px;
+      padding: 22px 16px;
+    }
+
+    .portrait-frame {
+      width: min(100%, 290px);
+    }
+
+    .portrait-index {
+      font-size: .45rem;
+    }
+
+    .portrait-caption {
+      font-size: .49rem;
+      margin-top: 0;
+      margin-bottom: 14px;
+      letter-spacing: .09em;
+    }
+
+    .visual-topline,
+    .visual-bottomline {
+      font-size: .48rem;
+    }
+
+    .hero-bottom {
+      margin-top: 30px;
+    }
+  }
+</style>

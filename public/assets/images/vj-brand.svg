@@ -1,0 +1,9 @@
+<svg viewBox="0 0 740 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(18, 10)">
+    <path d="M10,10H35L60,88L83,10H106L71,118H50L10,10Z" fill="#6DFF3F" />
+    <path d="M10,10H35L26,21H16L10,10Z" fill="#2FB81A" />
+    <path d="M102,10H124V85C124,107 109,119 87,119H80V100H87C97,100 102,94 102,82V10Z" fill="#E9F3EA" />
+  </g>
+  <line x1="168" y1="24" x2="168" y2="116" stroke="#2FB81A" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="196" y="81" fill="#E9F3EA" font-family="Inter, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="3.5">VARA PRASAD JADA</text>
+</svg>
