@@ -1,0 +1,129 @@
+
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="footer-main container">
+    <div class="footer-identity">
+      <a class="footer-brand" href="/" aria-label="Vara Prasad Jada home">
+        VARA PRASAD JADA<span>.</span>
+      </a>
+      <p>
+        Curious by nature. Independent by thinking.
+        Driven to create.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a
+        href="https://github.com/Varaprasad-Jada"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/vara-prasad-jada/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn <span aria-hidden="true">↗</span>
+      </a>
+
+      <a
+        href="https://www.waycode.in/founding-100"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Waycode <span aria-hidden="true">↗</span>
+      </a>
+
+      <a href="#recognition">Recognition</a>
+      <a href="#contact">Contact</a>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom container">
+    <span>© {year} Vara Prasad Jada. All rights reserved.</span>
+    <span>Designed with intent. Built independently.</span>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    border-top: 1px solid var(--border);
+    background: #070a08;
+  }
+
+  .footer-main {
+    padding-block: 52px 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  .footer-brand {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  .footer-brand span {
+    color: var(--green);
+  }
+
+  .footer-identity p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .footer-links a {
+    color: var(--muted);
+    font-size: 0.88rem;
+    transition: color 180ms ease;
+  }
+
+  .footer-links a:hover {
+    color: var(--green);
+  }
+
+  .footer-bottom {
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.78rem;
+  }
+
+  @media (max-width: 650px) {
+    .footer-main {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .footer-links {
+      gap: 18px;
+    }
+
+    .footer-bottom {
+      padding-block: 18px;
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+</style>
